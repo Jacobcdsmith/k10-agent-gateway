@@ -1,0 +1,8 @@
+{
+  "name": "mcp-server-sequential-thinking",
+  "private": true,
+  "version": "0.0.0",
+  "dependencies": {
+    "@modelcontextprotocol/server-sequential-thinking": "^2.2.1"
+  }
+}

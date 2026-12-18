@@ -1,0 +1,8 @@
+{
+  "name": "mcp-server-memory",
+  "private": true,
+  "version": "0.0.0",
+  "dependencies": {
+    "@modelcontextprotocol/server-memory": "^2.2.3"
+  }
+}

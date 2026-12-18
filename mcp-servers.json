@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "memory": { "enabled": true },
+    "sequential-thinking": { "enabled": true },
+    "filesystem": { "enabled": false },
+    "local-agent": { "enabled": true, "package": "@k10/local-agent" }
+  }
+}

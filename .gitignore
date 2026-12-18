@@ -1,0 +1,20 @@
+﻿# Local runtime and sensitive data
+node_modules/
+**/node_modules/
+logs/
+agent-workspace/
+experiment-sandbox/
+workspace/
+.k10-agent/
+**/.k10-agent/
+*.backup-*
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+AGENTS.md
+GEMINI.md

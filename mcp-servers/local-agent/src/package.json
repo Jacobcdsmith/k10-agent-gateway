@@ -1,0 +1,8 @@
+{
+  "name": "@k10/local-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "description": "Local-only coding agent runtime for the K10 host"
+}
